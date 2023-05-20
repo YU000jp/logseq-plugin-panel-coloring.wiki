@@ -31,20 +31,18 @@
 
 ### outline right border
 
-> As the outline gets deeper, a rainbow appears on the right side.
+- As the outline gets deeper, a rainbow appears on the right side.
 
 ![image](https://user-images.githubusercontent.com/111847207/205902934-21140e61-7ec2-41c7-b89a-834bb5719392.png)
 
 ### today & yesterday journal coloring
 
-> background-color: yellow & green (**light theme only)
+- background-color: yellow & green (**light theme only)
 
 ### choice closed-bullet color
 
-> Accentuate with color
-
 ## 🎨 Settings
 
-> Open Plugin settings from button for this plugin on upper right toolbar
+- Open Plugin settings from button for this plugin on upper right toolbar
 
 ![image](https://user-images.githubusercontent.com/111847207/224518718-de37c55f-33d7-48cd-987a-78721367a8c6.png)
