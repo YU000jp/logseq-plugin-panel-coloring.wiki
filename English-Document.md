@@ -15,7 +15,7 @@
 
 ### Admonition panel by tag
 
-- Nest with the tag as the parent.  It is possible to have a panel within a panel.
+- Nest with the tag as the parent.
    1. 🔴`#FAILED` / `#REMEDY`
    1. 🟠`#WARNING` / `#LEARNED`
    1. 🟡`#CAUTION` / `#DECLARATION`
