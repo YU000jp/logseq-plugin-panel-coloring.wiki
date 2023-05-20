@@ -11,18 +11,18 @@
 ### Tag coloring (batch block)
 
 - It is possible to set up to 12 tags. Set the background color and options in #tag words on settings.
-- Words matching the parent page of namespaces can cause duplication, just like with tags.
+> ⚠️Words matching the parent page of namespaces can cause duplication, just like with tags.
 
 ### Admonition panel by tag
 
 - Nest with the tag as the parent.  It is possible to have a panel within a panel.
-   1. 🔴`FAILED` / `REMEDY`
-   1. 🟠`WARNING` / `LEARNED`
-   1. 🟡`CAUTION` / `DECLARATION`
-   1. 🟢`SUCCESS` / `FACTS`
-   1. 🔵`NOTICE` / `INFO` / `REVIEW`
-   1. 🟣`QUESTION` / `DISCOVERY`
-   1. 🟤`REPORT` / `NOTE`
+   1. 🔴`#FAILED` / `#REMEDY`
+   1. 🟠`#WARNING` / `#LEARNED`
+   1. 🟡`#CAUTION` / `#DECLARATION`
+   1. 🟢`#SUCCESS` / `#FACTS`
+   1. 🔵`#NOTICE` / `#INFO` / `#REVIEW`
+   1. 🟣`#QUESTION` / `#DISCOVERY`
+   1. 🟤`#REPORT` / `#NOTE`
 
 ##### Admonition panel Selector
 
@@ -34,12 +34,6 @@
 - As the outline gets deeper, a rainbow appears on the right side.
 
 ![image](https://user-images.githubusercontent.com/111847207/205902934-21140e61-7ec2-41c7-b89a-834bb5719392.png)
-
-### today & yesterday journal coloring
-
-- background-color: yellow & green (**light theme only)
-
-### choice closed-bullet color
 
 ## 🎨 Settings
 
