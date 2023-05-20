@@ -2,33 +2,32 @@
 
 ### Page coloring (title and contents)
 
-> it is possible to set up to 12 pages. Set the background color and options in the page titles on settings.
+- It is possible to set up to 12 pages. Set the background color and options in the page titles on settings.
 
-#### [left sidebar] color underline on favorite list
+#### Color underline on favorite list (on left sidebar)
 
 ![image](https://user-images.githubusercontent.com/111847207/224722704-45ab6b09-3906-4404-949a-b6ace2745860.png)
 
-### Tag coloring
+### Tag coloring (batch block)
 
-> It is possible to set up to 12 tags. Set the background color and options in #tag words on settings.
+- It is possible to set up to 12 tags. Set the background color and options in #tag words on settings.
 - Words matching the parent page of namespaces can cause duplication, just like with tags.
 
 ### Admonition panel by tag
 
-> Nest with the tag as the parent.  It is possible to have a panel within a panel.
-
-    🔴FAILED / REMEDY
-    🟠WARNING / LEARNED
-    🟡CAUTION / DECLARATION
-    🟢SUCCESS / FACTS
-    🔵NOTICE / INFO / REVIEW
-    🟣QUESTION / DISCOVERY
-    🟤REPORT / NOTE
+- Nest with the tag as the parent.  It is possible to have a panel within a panel.
+   1. 🔴`FAILED` / `REMEDY`
+   1. 🟠`WARNING` / `LEARNED`
+   1. 🟡`CAUTION` / `DECLARATION`
+   1. 🟢`SUCCESS` / `FACTS`
+   1. 🔵`NOTICE` / `INFO` / `REVIEW`
+   1. 🟣`QUESTION` / `DISCOVERY`
+   1. 🟤`REPORT` / `NOTE`
 
 ##### Admonition panel Selector
 
-- slash command => `/🌈select admonition panel`
-- bullet contextmenu => `🌈select admonition`
+- slash command ⇒ `/🌈select admonition panel`
+- bullet context menu ⇒ `🌈select admonition`
 
 ### outline right border
 
