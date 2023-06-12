@@ -23,10 +23,10 @@
    1. 🟣`#QUESTION` / `#DISCOVERY`
    1. 🟤`#REPORT` / `#NOTE`
 
-##### Admonition panel Selector
+#### Admonition panel Selector
 
-- slash command ⇒ `/🌈select admonition panel`
-- bullet context menu ⇒ `🌈select admonition`
+- slash command ⇒ `/🌈Admonition Selector`
+- bullet context menu ⇒ `🌈Admonition Selector`
 
 ### outline right border
 
