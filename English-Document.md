@@ -2,15 +2,9 @@
 
 ### Page coloring (title and contents)
 
-- It is possible to set up to 12 pages. Set the background color and options in the page titles on settings.
-
 #### Color underline on favorite list and recent list (on left sidebar)
 
 ![image](https://user-images.githubusercontent.com/111847207/224722704-45ab6b09-3906-4404-949a-b6ace2745860.png)
-
-### Tag coloring (batch block)
-
-- It is possible to set up to 12 tags. Set the background color and options in #tag words on settings.
 
 ### Admonition panel by tag
 
